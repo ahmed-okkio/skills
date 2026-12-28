@@ -58,6 +58,6 @@ Done when no design question is still open and, if the user asked for a spec pag
 
 **Diagnose with a readout, not a guess.** When the user reports something visually wrong you cannot see, add a temporary on-page readout of the real numbers, ask for one line back, and strip it after. Three rounds of guessing cost more than one round of measurement.
 
-**Artifacts live in the scratchpad (a temp folder outside the repo), never the repo.** Working design files die with the feature. Open them with `start "" "<path>"` on Windows, `open` on macOS, `xdg-open` on Linux.
+**Artifacts live in the scratchpad (a temp folder outside the repo), never the repo.** Working design files die with the feature. Open them in the browser.
 
 **Subagents run in the background** as `subagent_type: "ahmed-skills:mockup-builder"` (file tools and Bash only, 1-hour cache so later rounds resume warm; `general-purpose` where that agent does not exist), one per surface, in a single message when independent, on the session's model: never pass a `model` override. Keep each agent's id: it owns its page for every later round. Relay their conclusions; never paste their transcripts.
